@@ -4,6 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.13"
 dependencies = [
+    "aiobcrypt==3.2.0.post1",
+    "beanie==1.30.0",
     "fastapi>=0.115.13",
+    "pydantic-settings>=2.10.0",
     "uvicorn>=0.34.3",
 ]
